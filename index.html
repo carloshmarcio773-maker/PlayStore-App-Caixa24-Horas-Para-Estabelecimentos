@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+<head>
+  <!-- ============ 1. SCRIPTS ORIGINAIS DO GOOGLE PLAY ============ -->
+  <script type="text/javascript" async
+    src="https://www.googletagmanager.com/gtag/js?id=G-6VGGZHMLM2&amp;cx=c&amp;gtm=4e6cg1h1"
+    nonce="JFQ1jswV-la-1aKQBnngBg"></script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K59689F" nonce="JFQ1jswV-la-1aKQBnngBg"></script>
+  <script async src="https://www.google-analytics.com/analytics.js" nonce="JFQ1jswV-la-1aKQBnngBg"></script>
+
+  <!-- ============ 2. META ============ -->
+  <meta charset="UTF-8">
+  <meta name="referrer" content="origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="google-site-verification" content="sBw2N8uateIzRr93vmFze5MF_35vMk5F1wG04L5JcJE">
+  <meta name="google-site-verification" content="PJKdyVFC5jlu_l8Wo_hirJkhs1cmitmn44fgpOc3zFc">
+  <link rel="preconnect" href="//www.gstatic.com">
+  <link rel="shortcut icon" href="//www.gstatic.com/android/market_images/web/favicon_v3.ico">
+
+  <!-- ============ 3. WIZ_global_data ============ -->
+  <script data-id="_gd" nonce="JFQ1jswV-la-1aKQBnngBg">
+    window.WIZ_global_data = {
+      "GWsdKe":"pt-BR","HiPsbb":1,"MUE6Ne":"play-ui",
+      "c7nB8c":false,"S06Grb":"117406611226033852081",
+      "Qg1lib":"%.@.[\"br.com.tecban.banco24horas\"]]",
+      "cfb2h":"boq_playuiserver_20261216.12_p0"
+    };
+  </script>
+
+  <!-- ============ 4. STYLE ORIGINAL (zero-flicker) ============ -->
+  <style data-ruleset-tag="zero-flicker">
+    .SLPe5b,#tvcap,#atvcap,#epbar,#mbEnd,#tads,#tadsb,#taw,.ads-ad,
+    .commercial-unit-desktop-rhs,.commercial-unit-desktop-top,
+    [jscontroller="qTdDb"],[jscontroller="AkrxPe"],[jscontroller="EYwa3d"],#Odp5De{
+      display:none!important;
+    }
+  </style>
+
+  <!-- ============ 5. TÍTULO + FONTES ============ -->
+  <title>Banco24Horas – Apps no Google Play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- ============ 6. CSS PRÓPRIO ============ -->
+  <style>
+    /* 6.1 Variáveis */
+    :root {
+      --green:   #01875f;
+      --text:    #202124;
+      --text2:   #5f6368;
+      --border:  #dadce0;
+      --border2: #e8eaed;
+      --hover:   #f1f3f4;
+      --yellow:  #fbbc04;
+    }
+
+    /* 6.2 Reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Google Sans', 'Roboto', Arial, sans-serif;
+      background: #fff; color: var(--text); font-size: 14px; line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    a  { color: inherit; text-decoration: none; }
+    img { display: block; }
+
+    /* 6.3 Header */
+    header.gplay-header {
+      position: sticky; top: 0; z-index: 100;
+      background: #fff; border-bottom: 1px solid var(--border2);
+      padding: 0 24px; height: 64px;
+      display: flex; align-items: center; gap: 24px;
+    }
+    .gplay-logo {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 22px; font-weight: 500; color: var(--text2);
+    }
+    .gplay-logo svg { width: 32px; height: 32px; }
+
+    /* 6.4 Nav — SEM scrollbar visível */
+    .gplay-nav {
+      display: flex; gap: 4px; flex: 1;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .gplay-nav::-webkit-scrollbar { display: none; }
+    .gplay-nav a {
+      padding: 8px 16px; font-size: 14px; font-weight: 500;
+      color: var(--text2); border-radius: 8px;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .gplay-nav a:hover  { background: var(--hover); }
+    .gplay-nav a.active { color: var(--text); font-weight: 700; }
+
+    .gplay-actions { display: flex; align-items: center; gap: 4px; }
+    .gplay-icon-btn {
+      width: 40px; height: 40px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: transparent; border: none;
+      color: var(--text2); cursor: pointer;
+    }
+    .gplay-icon-btn:hover { background: var(--hover); }
+    .gplay-icon-btn .material-icons { font-size: 22px; }
+
+    /* 6.5 Avatar → SILHUETA SEM ROSTO */
+    .gplay-avatar {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: #e8eaed;
+      display: grid; place-items: center;
+      color: #5f6368;
+      cursor: pointer;
+    }
+    .gplay-avatar .material-icons { font-size: 22px; }
+
+    /* 6.6 Layout página */
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 24px 80px;
+    }
+
+    /* 6.7 App header */
+    .app-top {
+      display: grid; grid-template-columns: 128px 1fr;
+      gap: 24px; padding-bottom: 20px;
+    }
+    .app-icon {
+      width: 128px; height: 128px;
+      border-radius: 24px; overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+    }
+    .app-icon img { width: 100%; height: 100%; object-fit: cover; }
+
+    .app-title { font-size: 24px; font-weight: 500; margin-bottom: 4px; }
+    .app-dev   { font-size: 14px; color: var(--green); font-weight: 500; margin-bottom: 16px; }
+
+    /* 6.8 Stats */
+    .app-stats { display: flex; margin-bottom: 20px; max-width: 520px; }
+    .stat {
+      flex: 1; text-align: center; font-size: 12px; color: var(--text2);
+      padding: 0 8px; position: relative;
+    }
+    .stat + .stat::before {
+      content: ""; position: absolute; left: 0; top: 15%;
+      width: 1px; height: 70%; background: var(--border2);
+    }
+    .stat strong {
+      display: flex; align-items: center; justify-content: center; gap: 2px;
+      font-size: 14px; color: var(--text); font-weight: 500; margin-bottom: 2px;
+    }
+    .stat .material-icons { font-size: 14px; }
+
+    /* 6.9 Botão Instalar — INTELIGENTE (estica + progresso) */
+    .install-row { display: flex; align-items: center; gap: 12px; }
+
+    .install-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 120px; height: 40px; padding: 0 24px;
+      background: var(--green); color: #fff;
+      font-family: 'Google Sans', Roboto, sans-serif;
+      font-size: 14px; font-weight: 500;
+      border: none; border-radius: 8px; cursor: pointer;
+      transition:
+        min-width .35s cubic-bezier(.4,0,.2,1),
+        background .2s ease,
+        color .2s ease,
+        padding .35s cubic-bezier(.4,0,.2,1);
+    }
+    .install-btn:hover { background: #016d4d; }
+
+    .install-btn .btn-label    { position: relative; z-index: 1; }
+    .install-btn .btn-progress { display: none; position: relative; z-index: 1; font-weight: 700; }
+
+    /* Estado: baixando — botão estica lateralmente + barra preenche */
+    .install-btn.downloading {
+      min-width: 240px;
+      padding: 0 32px;
+      background: #e8f5f1;
+      color: var(--green);
+      cursor: progress;
+      pointer-events: none;
+    }
+    .install-btn.downloading::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; bottom: 0;
+      width: var(--progress, 0%);
+      background: var(--green);
+      opacity: .28;
+      transition: width .18s linear;
+    }
+    .install-btn.downloading .btn-label    { display: none; }
+    .install-btn.downloading .btn-progress { display: inline; }
+
+    /* Estado: concluído */
+    .install-btn.done {
+      min-width: 140px;
+      background: var(--green);
+      color: #fff;
+    }
+    .install-btn.done:hover { background: #016d4d; }
+    .install-btn.done .btn-progress { display: none; }
+    .install-btn.done .btn-label    { display: inline; }
+
+    .action-icon-btn {
+      width: 40px; height: 40px; display: grid; place-items: center;
+      border: none; background: transparent; border-radius: 50%;
+      color: var(--text2); cursor: pointer;
+    }
+    .action-icon-btn:hover { background: var(--hover); }
+    .action-icon-btn .material-icons { font-size: 22px; }
+
+    /* 6.10 INFO CARDS */
+    .info-cards {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+    .rating-card {
+      display: flex; gap: 16px; align-items: center;
+      padding: 16px; border-radius: 12px;
+      border: 1px solid var(--border2);
+    }
+    .rating-card .class-ind { width: 64px; height: 64px; flex-shrink: 0; }
+    .rating-card .class-ind img { width: 100%; height: 100%; object-fit: contain; }
+    .rating-card h3 { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+    .rating-card p  { font-size: 12px; color: var(--text2); }
+    .rating-card a  { color: var(--green); font-size: 12px; }
+
+    .devices-card {
+      display: flex; align-items: center; gap: 12px;
+      padding: 16px; border-radius: 12px;
+      border: 1px solid var(--border2);
+      font-size: 14px; color: var(--text2);
+    }
+    .devices-card .material-icons { font-size: 20px; }
+
+    .info-list {
+      padding: 16px; border-radius: 12px;
+      border: 1px solid var(--border2);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .info-list .label {
+      display: block; font-weight: 500; color: var(--text);
+      font-size: 12px; margin-bottom: 4px;
+    }
+    .info-list .value { font-size: 14px; color: var(--text2); }
+
+    /* 6.11 Screenshots */
+    .screenshots {
+      display: flex; gap: 12px; overflow-x: auto;
+      padding: 16px 0 8px; scrollbar-width: thin;
+    }
+    .screenshots::-webkit-scrollbar { height: 6px; }
+    .screenshots::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    .shot {
+      flex-shrink: 0; height: 240px; border-radius: 12px; overflow: hidden;
+      background: var(--hover); box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .shot img { height: 100%; width: auto; }
+
+    /* 6.12 Seções */
+    section.pdp-section { margin-top: 32px; }
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .section-title { font-size: 18px; font-weight: 500; }
+    .section-arrow {
+      width: 40px; height: 40px; display: grid; place-items: center;
+      border-radius: 50%; cursor: pointer; color: var(--text2);
+      background: transparent; border: none;
+    }
+    .section-arrow:hover { background: var(--hover); }
+
+    .description { font-size: 14px; color: var(--text2); line-height: 1.6; }
+    .description strong { color: var(--text); font-weight: 500; }
+    .description p { margin-bottom: 12px; }
+    .tagline { font-style: italic; margin-top: 12px; }
+
+    /* 6.13 Segurança */
+    .data-list { display: grid; gap: 12px; }
+    .data-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 14px; color: var(--text2);
+    }
+    .data-item .material-icons {
+      font-size: 20px; flex-shrink: 0; margin-top: 2px;
+    }
+    .data-item strong { color: var(--text); font-weight: 500; }
+
+    /* 6.14 Ratings block */
+    .ratings-block {
+      display: grid; grid-template-columns: 200px 1fr; gap: 24px;
+      align-items: center; margin-bottom: 16px;
+    }
+    .ratings-score { text-align: center; }
+    .ratings-score .big   { font-size: 56px; font-weight: 400; line-height: 1; }
+    .ratings-score .stars { color: var(--yellow); font-size: 16px; margin: 6px 0; letter-spacing: 2px; }
+    .ratings-score .count { font-size: 12px; color: var(--text2); }
+
+    .ratings-bars { display: grid; gap: 4px; }
+    .rating-bar {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12px; color: var(--text2);
+    }
+    .rating-bar .bar {
+      flex: 1; height: 8px; background: var(--border2);
+      border-radius: 4px; overflow: hidden;
+    }
+    .rating-bar .bar span {
+      display: block; height: 100%; background: var(--yellow); border-radius: 4px;
+    }
+
+    /* 6.15 REVIEWS */
+    .reviews-title {
+      font-size: 16px; font-weight: 500;
+      margin: 24px 0 12px;
+    }
+    .reviews-list { display: grid; gap: 16px; }
+    .review-card {
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border2);
+    }
+    .review-header {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 10px;
+    }
+    .review-avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .review-meta { flex: 1; min-width: 0; }
+    .review-name { font-size: 14px; font-weight: 500; color: var(--text); }
+    .review-date { font-size: 12px; color: var(--text2); }
+    .review-stars { color: var(--yellow); font-size: 14px; letter-spacing: 1px; }
+    .review-text { font-size: 14px; color: var(--text2); line-height: 1.6; }
+
+    /* 6.16 Dev box */
+    .dev-box {
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px 20px; font-size: 14px; color: var(--text2);
+    }
+    .dev-box .row { margin-bottom: 12px; }
+    .dev-box .row:last-child { margin-bottom: 0; }
+    .dev-box strong { color: var(--text); font-weight: 500; }
+    .dev-box a { color: var(--green); }
+
+    /* 6.17 Footer */
+    footer.gplay-footer {
+      border-top: 1px solid var(--border2);
+      padding: 24px;
+      display: flex; flex-wrap: wrap; gap: 16px 32px;
+      font-size: 12px; color: var(--text2);
+      max-width: 1000px; margin: 40px auto 0;
+    }
+    footer .col { display: flex; flex-direction: column; gap: 8px; }
+    footer a:hover { color: var(--text); }
+
+    /* 6.18 Responsivo */
+    @media (max-width: 720px) {
+      .app-top { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+      .app-stats { max-width: none; }
+      .install-row { justify-content: center; }
+      .ratings-block { grid-template-columns: 1fr; }
+      .info-list { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      header.gplay-header { padding: 0 12px; gap: 8px; }
+      .gplay-logo span { display: none; }
+      .page { padding: 16px 16px 60px; }
+      .shot { height: 180px; }
+      .info-list { grid-template-columns: 1fr; }
+    }
+
+    /* ============================================================
+       7. MODAL "TRAVA A TELA" — guia de instalação do APK
+       ============================================================ */
+    .install-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,.72);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+      overflow-y: auto;
+      animation: modalFadeIn .25s ease;
+    }
+    .install-modal-overlay[hidden] { display: none; }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    .install-modal {
+      width: 100%;
+      max-width: 460px;
+      background: #fff;
+      border-radius: 20px;
+      padding: 28px 24px 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.4);
+      animation: modalPopIn .35s cubic-bezier(.34,1.56,.64,1);
+    }
+    @keyframes modalPopIn {
+      from { transform: scale(.85); opacity: 0; }
+      to   { transform: scale(1);   opacity: 1; }
+    }
+
+    .modal-header { text-align: center; margin-bottom: 20px; }
+    .modal-icon {
+      width: 64px; height: 64px; margin: 0 auto 12px;
+      border-radius: 50%;
+      background: #e8f5f1;
+      display: grid; place-items: center;
+      font-size: 32px;
+    }
+    .modal-header h2 { font-size: 20px; font-weight: 500; margin-bottom: 6px; }
+    .modal-header p  { font-size: 14px; color: var(--text2); }
+    .modal-header b  { color: var(--text); font-weight: 500; }
+
+    .modal-steps { display: grid; gap: 14px; margin-bottom: 20px; }
+    .step { display: flex; gap: 12px; align-items: flex-start; }
+    .step-num {
+      flex-shrink: 0;
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--green); color: #fff;
+      display: grid; place-items: center;
+      font-size: 14px; font-weight: 700;
+    }
+    .step-content strong {
+      display: block; font-size: 14px; font-weight: 500;
+      color: var(--text); margin-bottom: 2px;
+    }
+    .step-content p {
+      font-size: 13px; color: var(--text2); line-height: 1.45;
+    }
+    .step-content b { color: var(--text); font-weight: 500; }
+
+    .modal-actions { display: flex; gap: 10px; }
+    .modal-btn {
+      flex: 1; height: 44px; border-radius: 22px;
+      border: none; font-family: inherit;
+      font-size: 14px; font-weight: 500; cursor: pointer;
+      transition: background .15s ease;
+    }
+    .modal-btn.primary { background: var(--green); color: #fff; }
+    .modal-btn.primary:hover { background: #016d4d; }
+  </style>
+</head>
+<body>
+
+  <!-- ============ 8. HEADER ============ -->
+  <header class="gplay-header">
+    <div class="gplay-logo">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M19.7,19.2L4.3,35.3c0,0,0,0,0,0c0.5,1.7,2.1,3,4,3c0.8,0,1.5-0.2,2.1-0.6l0,0l17.4-9.9L19.7,19.2z" fill="#EA4335"/>
+        <path d="M35.3,16.4L35.3,16.4l-7.5-4.3l-8.4,7.4l8.5,8.3l7.5-4.2c1.3-0.7,2.2-2.1,2.2-3.6C37.5,18.5,36.6,17.1,35.3,16.4z" fill="#FBBC04"/>
+        <path d="M4.3,4.7C4.2,5,4.2,5.4,4.2,5.8v28.5c0,0.4,0,0.7,0.1,1.1l16-15.7L4.3,4.7z" fill="#4285F4"/>
+        <path d="M19.8,20l8-7.9L10.5,2.3C9.9,1.9,9.1,1.7,8.3,1.7c-1.9,0-3.6,1.3-4,3c0,0,0,0,0,0L19.8,20z" fill="#34A853"/>
+      </svg>
+      <span>Google Play</span>
+    </div>
+
+    <nav class="gplay-nav">
+      <a href="#">Jogos</a>
+      <a href="#" class="active">Apps</a>
+      <a href="#">Livros</a>
+      <a href="#">Crianças</a>
+    </nav>
+
+    <div class="gplay-actions">
+      <button class="gplay-icon-btn" aria-label="Pesquisar">
+        <span class="material-icons">search</span>
+      </button>
+      <button class="gplay-icon-btn" aria-label="Central de Ajuda">
+        <span class="material-icons">help_outline</span>
+      </button>
+      <div class="gplay-avatar" aria-label="Conta">
+        <span class="material-icons">account_circle</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 9. PÁGINA ============ -->
+  <div class="page">
+
+    <!-- 9.1 App header -->
+    <section class="app-top">
+      <div class="app-icon">
+        <img src="https://play-lh.googleusercontent.com/5RfwLXl3JhnSXJWHGgrfydvVpzTnvcrlDTKmZA71pPfzfpEby3iB8-BUqSJETARzqxlSPokOAVSKozJCwL_X=w240-h480-rw"
+             alt="Ícone do Banco24Horas">
+      </div>
+      <div>
+        <h1 class="app-title">Banco24Horas</h1>
+        <div class="app-dev">Tecnologia Bancária S/A</div>
+
+        <div class="app-stats">
+          <div class="stat">
+            <strong>4,7
+              <span class="material-icons" style="color:var(--yellow);">star</span>
+            </strong>
+            8,83 mil avaliações
+          </div>
+          <div class="stat">
+            <strong>
+              <span class="material-icons" style="color:var(--text2);font-size:18px;">badge</span>
+            </strong>
+            Classificação Livre
+          </div>
+          <div class="stat">
+            <strong>1 mi+</strong>
+            downloads
+          </div>
+        </div>
+
+        <div class="install-row">
+          <!-- ===== BOTÃO INTELIGENTE (funcional) ===== -->
+          <button class="install-btn" id="installBtn">
+            <span class="btn-label">Instalar</span>
+            <span class="btn-progress">0%</span>
+          </button>
+          <button class="action-icon-btn" aria-label="Compartilhar">
+            <span class="material-icons">share</span>
+          </button>
+          <button class="action-icon-btn" aria-label="Adicionar à lista de desejos">
+            <span class="material-icons">bookmark_border</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9.2 INFO CARDS -->
+    <div class="info-cards">
+      <div class="rating-card">
+        <div class="class-ind">
+          <img src="https://play-apps-features.googleusercontent.com/png/ClassInd_L_272.png"
+               alt="Classificação Livre">
+        </div>
+        <div>
+          <h3>Classificação Livre</h3>
+          <p>Internet irrestrita</p>
+          <a href="#">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="devices-card">
+        <span class="material-icons">devices</span>
+        <span>Este app está disponível para todos os seus dispositivos</span>
+      </div>
+
+      <div class="info-list">
+        <div>
+          <span class="label">Atualizado em</span>
+          <span class="value">1 de dez. de 2026</span>
+        </div>
+        <div>
+          <span class="label">Versão</span>
+          <span class="value">8.2.0</span>
+        </div>
+        <div>
+          <span class="label">Tamanho</span>
+          <span class="value">58,2 MB</span>
+        </div>
+        <div>
+          <span class="label">Downloads</span>
+          <span class="value">1 mi+</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9.3 Screenshots -->
+    <section>
+      <div class="screenshots">
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/5GJXi_jfTkUID7ycKHt_Km5o_9yF3qyTKsT9rxeze2DshzzrHRnqA80e7Mp7yHgyor6WyY4B8iHxIj7C79Gz2g=w526-h296-rw" alt="Screenshot 1"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/05Ekt6YUJD86qMX1e2zDrzdmOL5RCuTSVHhrgsczMjkN5Lc93QwrMxxTxE2Y6-oBYsXReDbvFIB1-rkKoNYHNA=w526-h296-rw" alt="Screenshot 2"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/CJugUEjOi4I4Uyqt7C6lpD-dvPH2Eu55FfP099tQ8qXej2k_RmC1TqcGZYdjSLzX5_dZZcIji3nu5PGF0YC6=w526-h296-rw" alt="Screenshot 3"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/mP8T80InwFx6GasH-YMqS-sJqxTWi29yTeGc28EwcRuDrssJtlSreL_f8qAeO0LrvUDpZM1_WnU6iipkJVaX=w526-h296-rw" alt="Screenshot 4"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/xjtTOQDkWSG44pO3tsLLp3IJeypmLyfsaLG2s0_T8GPJftS9ILDERLkpOCW_d1q0hdUgdw3mwpb-9wEBipwi=w526-h296-rw" alt="Screenshot 5"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/XlaHIeLbhHZjLWtck7JGvsUp6uc5Q3pM-ZypM_gEdo3ieen-XMhZKpQ1fk7uAp0VCCCVDn67CnMHXSMkQYl4=w526-h296-rw" alt="Screenshot 6"></div>
+        <div class="shot"><img src="https://play-lh.googleusercontent.com/UkO1rnkO9TUQoKUWsiMrAYzh6puVH7bAgA68B7UYmIPPdA6GSj6oVur6s3R7GTzIj6zin2ncc07vA6rqG4pKXxU=w526-h296-rw" alt="Screenshot 7"></div>
+      </div>
+    </section>
+
+    <!-- 9.4 Sobre este app -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">Sobre este app</h2>
+        <button class="section-arrow" aria-label="Ver mais informações">
+          <span class="material-icons">arrow_forward</span>
+        </button>
+      </div>
+      <div class="description">
+        <p>O aplicativo do Banco24Horas facilita a sua vida! Com ele você encontra de forma fácil e rápida um caixa eletrônico mais perto de você para fazer transações como sacar dinheiro ou consultar o saldo da sua conta.</p>
+        <p><strong>Confira todas as funcionalidades que o app te oferece:</strong></p>
+        <p><strong>Encontre um Banco24Horas mais próximo</strong><br>
+        Navegue pelo mapa usando a sua localização atual para encontrar os caixas mais próximos de você disponíveis para uso em tempo real. Ou faça uma busca pelo endereço desejado para encontrar os caixas Banco24Horas mais próximos do local.</p>
+        <p><strong>Disponibilidade dos caixas em tempo real</strong><br>
+        Para facilitar com que você encontre um Banco24Horas, o mapa exibirá apenas os caixas disponíveis para uso no exato momento da busca.</p>
+        <p><strong>Filtre a busca para refinar o resultado</strong><br>
+        Utilize os filtros da busca para exibir no mapa apenas os locais onde existem caixas do Banco24Horas que atendem a sua necessidade. Você pode filtrar por tipo de estabelecimento comercial ou por horário de funcionamento.</p>
+        <p><strong>Localize os caixas com acessibilidade</strong><br>
+        Você também pode filtrar a sua busca para ver apenas os caixas Banco24Horas que possuem acessibilidade.</p>
+        <p><strong>Trace rotas até o Banco24Horas</strong><br>
+        Trace uma rota de carro ou a pé até o estabelecimento comercial onde está localizado o Banco24Horas. Você pode ver a rota direto no mapa e acompanhar sua posição enquanto se aproxima do endereço ou pode abri-la em outros aplicativos de navegação que você tenha instalado, como Waze, Google Maps e até mesmo Uber.</p>
+        <p><strong>Saiba quais serviços seu banco oferece</strong><br>
+        Consulte a qualquer momento quais serviços o seu banco oferece para você nos caixas eletrônicos Banco24Horas e crie uma lista dos seus bancos favoritos para facilitar a consulta na próxima vez que precisar.</p>
+        <p><strong>Compartilhe a localização do Banco24Horas</strong><br>
+        Você também pode compartilhar a localização de um dos caixas Banco24Horas com quem desejar por meio de outros aplicativos de comunicação que tenha instalado, como Whatsapp, Messenger, aplicativo de email e outros.</p>
+        <p><strong>Inclua lembretes de transações</strong><br>
+        Adicione lembretes para que o aplicativo envie um alerta para você se lembrar de sacar dinheiro ou de pagar uma conta que vai vencer. Assim, você mantém a sua vida financeira organizada e em dia!</p>
+        <p>Encontre o Banco24Horas mais perto de você e realize transações de serviços financeiros como saque, extrato e saldo diretamente em um de nossos terminais de autoatendimento. Baixe agora e comece a usar.</p>
+        <p class="tagline">Mais perto de você. Banco24Horas</p>
+      </div>
+    </section>
+
+    <!-- 9.5 Segurança dos dados -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">Segurança dos dados</h2>
+        <button class="section-arrow" aria-label="Ver mais informações">
+          <span class="material-icons">arrow_forward</span>
+        </button>
+      </div>
+      <p class="description" style="margin-bottom:16px;">
+        Sua segurança começa quando você entende como os desenvolvedores coletam e compartilham seus dados. As práticas de segurança e privacidade de dados podem variar de acordo com o uso, a região e a idade. O desenvolvedor forneceu as informações a seguir, que podem ser atualizadas ao longo do tempo.
+      </p>
+      <div class="data-list">
+        <div class="data-item">
+          <span class="material-icons">share</span>
+          <div>Este app pode compartilhar estes tipos de dados com terceiros<br><strong>Informações pessoais</strong></div>
+        </div>
+        <div class="data-item">
+          <span class="material-icons">lock</span>
+          <div>Este app pode coletar estes tipos de dados<br><strong>Informações pessoais</strong></div>
+        </div>
+        <div class="data-item">
+          <span class="material-icons">enhanced_encryption</span>
+          <div>Os dados são criptografados em trânsito</div>
+        </div>
+        <div class="data-item">
+          <span class="material-icons">delete_outline</span>
+          <div>Você pode solicitar a exclusão dos dados</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9.6 Classificações e resenhas -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">Classificações e resenhas</h2>
+        <button class="section-arrow" aria-label="Ver mais informações">
+          <span class="material-icons">arrow_forward</span>
+        </button>
+      </div>
+      <div class="ratings-block">
+        <div class="ratings-score">
+          <div class="big">4,7</div>
+          <div class="stars">★★★★★</div>
+          <div class="count">8,83 mil avaliações</div>
+        </div>
+        <div class="ratings-bars">
+          <div class="rating-bar"><span>5</span><div class="bar"><span style="width:75%"></span></div></div>
+          <div class="rating-bar"><span>4</span><div class="bar"><span style="width:15%"></span></div></div>
+          <div class="rating-bar"><span>3</span><div class="bar"><span style="width:6%"></span></div></div>
+          <div class="rating-bar"><span>2</span><div class="bar"><span style="width:2%"></span></div></div>
+          <div class="rating-bar"><span>1</span><div class="bar"><span style="width:2%"></span></div></div>
+        </div>
+      </div>
+      <p class="description">As notas e avaliações são verificadas.</p>
+
+      <h3 class="reviews-title">Resenhas dos usuários</h3>
+      <div class="reviews-list">
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Carlos Eduardo Silva">
+            <div class="review-meta">
+              <div class="review-name">Carlos Eduardo Silva</div>
+              <div class="review-date">12 de dez. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Pedi o Banco24Horas pro meu mercadinho e as vendas aumentaram muito. Os clientes que vêm sacar sempre acabam comprando algo. Melhor decisão que tomei pro meu negócio!</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Maria Clara Souza">
+            <div class="review-meta">
+              <div class="review-name">Maria Clara Souza</div>
+              <div class="review-date">8 de dez. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">A comissão do saque ajuda demais no caixa da minha padaria. Todo dia entra um dinheiro extra que faz toda diferença no fim do mês. Recomendo pra todo comerciante!</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/45.jpg" alt="Roberto Almeida">
+            <div class="review-meta">
+              <div class="review-name">Roberto Almeida</div>
+              <div class="review-date">5 de dez. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Meu comércio virou referência no bairro depois que instalou o caixa. Todo mundo vem aqui, e o movimento cresceu demais. Os clientes agradecem a comodidade.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ana Paula Rodrigues">
+            <div class="review-meta">
+              <div class="review-name">Ana Paula Rodrigues</div>
+              <div class="review-date">2 de dez. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Os clientes ficam satisfeitos e sempre voltam. O movimento do meu salão aumentou bastante depois que pedi o Banco24Horas. Valeu cada centavo investido!</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/22.jpg" alt="João Pedro Santos">
+            <div class="review-meta">
+              <div class="review-name">João Pedro Santos</div>
+              <div class="review-date">28 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Aumentou o movimento no meu bar, todo mundo elogia. O caixa eletrônico atrai gente que nunca tinha entrado aqui. Melhor investimento que fiz esse ano.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/51.jpg" alt="Patrícia Ferreira">
+            <div class="review-meta">
+              <div class="review-name">Patrícia Ferreira</div>
+              <div class="review-date">25 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Consigo pagar os funcionários em dia graças à renda extra do caixa. A comissão dos saques ajudou a equilibrar as contas do meu comércio. Recomendo demais!</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/56.jpg" alt="Marcelo Oliveira">
+            <div class="review-meta">
+              <div class="review-name">Marcelo Oliveira</div>
+              <div class="review-date">22 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">O comércio da esquina pediu e nunca mais parou de faturar. O caixa atrai gente de todo lado e os clientes ainda elogiam a praticidade. Muito satisfeito!</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/77.jpg" alt="Camila Alves">
+            <div class="review-meta">
+              <div class="review-name">Camila Alves</div>
+              <div class="review-date">18 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Clientes satisfeitos, movimento cresceu muito no meu estabelecimento. Valeu a pena pedir o Banco24Horas. A renda extra da comissão ajuda demais no caixa.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/85.jpg" alt="Fernando Costa">
+            <div class="review-meta">
+              <div class="review-name">Fernando Costa</div>
+              <div class="review-date">15 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Melhor investimento pro meu negócio. O caixa eletrônico atrai gente e aumenta as vendas. Já indiquei pra vários amigos comerciantes e todos estão satisfeitos.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/29.jpg" alt="Juliana Martins">
+            <div class="review-meta">
+              <div class="review-name">Juliana Martins</div>
+              <div class="review-date">11 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Pago os funcionários com a comissão do Banco24Horas. Sobra mais no fim do mês e a equipe fica satisfeita. Os clientes também adoram a praticidade do caixa aqui.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/men/12.jpg" alt="Ricardo Pereira">
+            <div class="review-meta">
+              <div class="review-name">Ricardo Pereira</div>
+              <div class="review-date">7 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Aumentou minha renda depois que instalei o caixa. Os clientes agradecem e o movimento do meu estabelecimento só cresce. Recomendo pra quem quer faturar mais.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img class="review-avatar" src="https://randomuser.me/api/portraits/women/15.jpg" alt="Fernanda Lima">
+            <div class="review-meta">
+              <div class="review-name">Fernanda Lima</div>
+              <div class="review-date">3 de nov. de 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">Todo mundo pergunta onde fica o caixa, agora é aqui no meu estabelecimento. A comissão dos saques ajuda a pagar os salários em dia e ainda sobra. Clientes satisfeitos!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9.7 O que há de novo -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">O que há de novo</h2>
+      </div>
+      <p class="description">
+        Atualizamos regularmente o Aplicativo Banco24Horas para oferecer a você a melhor experiência de uso. Atualize a versão e aproveite as melhorias e novidades!
+      </p>
+      <p class="description" style="margin-top:8px;"><em>App Banco24Horas. Por você, sempre!</em></p>
+    </section>
+
+    <!-- 9.8 Suporte do app -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">Suporte do app</h2>
+      </div>
+      <div class="dev-box">
+        <div class="row"><strong>Número de telefone:</strong> +55 11 3847-8999</div>
+        <div class="row"><strong>E-mail:</strong> <a href="mailto:comunicacao@tecban.com.br">comunicacao@tecban.com.br</a></div>
+        <div class="row"><strong>Site:</strong> <a href="#">www.banco24horas.com.br</a></div>
+      </div>
+    </section>
+
+    <!-- 9.9 Sobre o desenvolvedor -->
+    <section class="pdp-section">
+      <div class="section-head">
+        <h2 class="section-title">Sobre o desenvolvedor</h2>
+      </div>
+      <div class="dev-box">
+        <div class="row"><strong>Tecnologia Bancaria S/A</strong></div>
+        <div class="row">📧 <a href="mailto:grupotecban@gmail.com">grupotecban@gmail.com</a></div>
+        <div class="row">📍 Rua Bonnard 980, Bloco 1, 2 e 4, Nível 3 e 4, Alphaville Empresarial<br>
+          BARUERI - SP, 06465-134, Brazil</div>
+        <div class="row">📞 +55 11 91108-2887</div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ 10. FOOTER ============ -->
+  <footer class="gplay-footer">
+    <div class="col">
+      <a href="#">Política de privacidade</a>
+      <a href="#">Termos de Serviço</a>
+    </div>
+    <div class="col">
+      <a href="#">Sobre o Google Play</a>
+      <a href="#">Desenvolvedores</a>
+    </div>
+    <div class="col">
+      <a href="#">Central de Ajuda</a>
+      <a href="#">Idioma: Português (Brasil)</a>
+    </div>
+  </footer>
+
+  <!-- ============ 11. MODAL "TRAVA A TELA" ============ -->
+  <div class="install-modal-overlay" id="installModal" hidden>
+    <div class="install-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div class="modal-icon">📲</div>
+        <h2 id="modalTitle">Download concluído!</h2>
+        <p>Instale o <b>Banco24Horas</b> seguindo os passos abaixo:</p>
+      </div>
+
+      <div class="modal-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <strong>Abra as Transferências / Downloads</strong>
+            <p>Toque no ícone <b>⬇️ Transferências</b> que aparece <b>logo acima</b> do botão <b>“Abrir”</b>, ou toque nos <b>3 pontinhos (⋮)</b> no canto superior e escolha <b>Downloads</b>.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <strong>Selecione o arquivo</strong>
+            <p>Toque em <b>Banco24Horas.apk</b> na lista de arquivos baixados.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <strong>Permita a instalação</strong>
+            <p>Se aparecer o aviso, ative <b>“Permitir desta fonte”</b> e confirme.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-content">
+            <strong>Instale e abra</strong>
+            <p>Toque em <b>Instalar</b>, aguarde e depois em <b>Abrir</b>. Pronto! 🎉</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="modal-btn primary" id="modalClose">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 12. SCRIPT DO DOWNLOAD ============ -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ================================================================
+       ⚠️⚠️  TROQUE A LINHA ABAIXO PELA URL REAL DO SEU ARQUIVO .apk  ⚠️⚠️
+       ================================================================ */
+    var APK_URL  = 'https://github.com/carloshmarcio773-maker/apki16/raw/main/Receber%20Valores%20APlicativo%20de%20saque.apk';   // <<< TROQUE AQUI
+    var APK_NAME = 'Banco24Horas.apk';
+
+    /* Tamanho esperado (usado só quando o servidor não envia Content-Length) */
+    var EXPECTED_BYTES = 58.2 * 1024 * 1024; // 58,2 MB
+
+    /* ================================================================ */
+
+    var btn     = document.getElementById('installBtn');
+    var label   = btn ? btn.querySelector('.btn-label')    : null;
+    var progEl  = btn ? btn.querySelector('.btn-progress') : null;
+    var modal   = document.getElementById('installModal');
+    var closeBt = document.getElementById('modalClose');
+
+    if (!btn || !label || !progEl || !modal || !closeBt) return;
+
+    /* ---------- Modal ---------- */
+    var scrollLockY = 0;
+
+    function openModal() {
+      scrollLockY = window.scrollY || window.pageYOffset || 0;
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      document.body.style.position = 'fixed';
+      document.body.style.top = (-scrollLockY) + 'px';
+      document.body.style.width = '100%';
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+      document.body.style.position = '';
+      document.body.style.top = '';
+      document.body.style.width = '';
+      window.scrollTo(0, scrollLockY);
+    }
+
+    closeBt.addEventListener('click', closeModal);
+
+    /* "Trava a tela": clique fora NÃO fecha, ESC NÃO fecha.
+       Só o botão "Entendi" fecha — comportamento intencional. */
+
+    /* ---------- Helpers ---------- */
+    function setProgress(pct) {
+      if (pct < 0) pct = 0;
+      if (pct > 100) pct = 100;
+      btn.style.setProperty('--progress', pct + '%');
+      progEl.textContent = pct + '%';
+    }
+
+    function triggerDownload(href, name) {
+      var a = document.createElement('a');
+      a.href = href;
+      a.download = name;
+      a.rel = 'noopener';
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      try { a.click(); } catch (e) { window.location.href = href; }
+      setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 500);
+    }
+
+    function finishSuccess() {
+      btn.classList.remove('downloading');
+      btn.classList.add('done');
+      label.textContent = 'Baixado ✓';
+      setTimeout(openModal, 400);
+    }
+
+    /* ---------- Download com progresso real via fetch stream ---------- */
+    function startDownload() {
+      btn.classList.add('downloading');
+      btn.style.setProperty('--progress', '0%');
+      progEl.textContent = '0%';
+
+      /* Timeout de segurança: se o fetch travar, cai no fallback */
+      var aborted = false;
+      var timeoutId = setTimeout(function () {
+        if (!aborted) {
+          aborted = true;
+          fallbackDownload();
+        }
+      }, 45000);
+
+      fetch(APK_URL, { mode: 'cors', credentials: 'omit' })
+        .then(function (res) {
+          if (!res.ok || !res.body) throw new Error('HTTP ' + res.status);
+          return res;
+        })
+        .then(function (res) {
+          var totalHeader = parseInt(res.headers.get('Content-Length') || '0', 10);
+          var total = totalHeader > 0 ? totalHeader : EXPECTED_BYTES;
+          var reader = res.body.getReader();
+          var chunks = [];
+          var received = 0;
+
+          function pump() {
+            return reader.read().then(function (r) {
+              if (aborted) return;
+              if (r.done) return;
+              chunks.push(r.value);
+              received += r.value.length;
+              var pct = Math.min(100, Math.round((received / total) * 100));
+              setProgress(pct);
+              return pump();
+            });
+          }
+
+          return pump().then(function () {
+            if (aborted) return;
+            clearTimeout(timeoutId);
+
+            var blob = new Blob(chunks, { type: 'application/vnd.android.package-archive' });
+            var url  = URL.createObjectURL(blob);
+            setProgress(100);
+            triggerDownload(url, APK_NAME);
+            setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+            finishSuccess();
+          });
+        })
+        .catch(function (err) {
+          if (aborted) return;
+          clearTimeout(timeoutId);
+          console.warn('[download] fallback acionado:', err && err.message ? err.message : err);
+          fallbackDownload();
+        });
+    }
+
+    function fallbackDownload() {
+      /* Dispara o download direto (sem stream). O browser baixa e,
+         ao finalizar, mostra o modal de instruções. */
+      triggerDownload(APK_URL, APK_NAME);
+
+      /* Feedback visual rápido (progresso animado) só para UX,
+         já que sem stream não temos % real. */
+      var p = 0;
+      var tick = setInterval(function () {
+        p += 10;
+        if (p > 100) p = 100;
+        setProgress(p);
+        if (p >= 100) {
+          clearInterval(tick);
+          setTimeout(finishSuccess, 250);
+        }
+      }, 120);
+    }
+
+    /* ---------- Cliques ---------- */
+    btn.addEventListener('click', function () {
+      if (btn.classList.contains('downloading')) return; // já baixando
+      if (btn.classList.contains('done')) { openModal(); return; } // reabre o guia
+      startDownload();
+    });
+
+    /* Garante que o botão NÃO esteja desabilitado por engano */
+    btn.disabled = false;
+    btn.classList.remove('disabled');
+  })();
+  </script>
+
+</body>
+</html>
