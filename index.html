@@ -288,6 +288,33 @@
     .description p { margin-bottom: 12px; }
     .tagline { font-style: italic; margin-top: 12px; }
 
+    /* 6.12.1 Descrição recolhível */
+    .description-more { display: none; }
+    .description-more.open { display: block; }
+
+    .description-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 4px;
+      padding: 8px 14px;
+      background: transparent;
+      border: none;
+      border-radius: 8px;
+      color: var(--green);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background .15s ease;
+    }
+    .description-toggle:hover { background: #e8f5f1; }
+    .description-toggle .material-icons {
+      font-size: 20px;
+      transition: transform .25s ease;
+    }
+    .description-toggle.open .material-icons { transform: rotate(180deg); }
+
     /* 6.13 Segurança */
     .data-list { display: grid; gap: 12px; }
     .data-item {
@@ -602,31 +629,57 @@
     <section class="pdp-section">
       <div class="section-head">
         <h2 class="section-title">Sobre este app</h2>
-        <button class="section-arrow" aria-label="Ver mais informações">
+        <button class="section-arrow" id="descArrow" aria-label="Expandir descrição">
           <span class="material-icons">arrow_forward</span>
         </button>
       </div>
+
       <div class="description">
-        <p>O aplicativo do Banco24Horas facilita a sua vida! Com ele você encontra de forma fácil e rápida um caixa eletrônico mais perto de você para fazer transações como sacar dinheiro ou consultar o saldo da sua conta.</p>
-        <p><strong>Confira todas as funcionalidades que o app te oferece:</strong></p>
-        <p><strong>Encontre um Banco24Horas mais próximo</strong><br>
-        Navegue pelo mapa usando a sua localização atual para encontrar os caixas mais próximos de você disponíveis para uso em tempo real. Ou faça uma busca pelo endereço desejado para encontrar os caixas Banco24Horas mais próximos do local.</p>
-        <p><strong>Disponibilidade dos caixas em tempo real</strong><br>
-        Para facilitar com que você encontre um Banco24Horas, o mapa exibirá apenas os caixas disponíveis para uso no exato momento da busca.</p>
-        <p><strong>Filtre a busca para refinar o resultado</strong><br>
-        Utilize os filtros da busca para exibir no mapa apenas os locais onde existem caixas do Banco24Horas que atendem a sua necessidade. Você pode filtrar por tipo de estabelecimento comercial ou por horário de funcionamento.</p>
-        <p><strong>Localize os caixas com acessibilidade</strong><br>
-        Você também pode filtrar a sua busca para ver apenas os caixas Banco24Horas que possuem acessibilidade.</p>
-        <p><strong>Trace rotas até o Banco24Horas</strong><br>
-        Trace uma rota de carro ou a pé até o estabelecimento comercial onde está localizado o Banco24Horas. Você pode ver a rota direto no mapa e acompanhar sua posição enquanto se aproxima do endereço ou pode abri-la em outros aplicativos de navegação que você tenha instalado, como Waze, Google Maps e até mesmo Uber.</p>
-        <p><strong>Saiba quais serviços seu banco oferece</strong><br>
-        Consulte a qualquer momento quais serviços o seu banco oferece para você nos caixas eletrônicos Banco24Horas e crie uma lista dos seus bancos favoritos para facilitar a consulta na próxima vez que precisar.</p>
-        <p><strong>Compartilhe a localização do Banco24Horas</strong><br>
-        Você também pode compartilhar a localização de um dos caixas Banco24Horas com quem desejar por meio de outros aplicativos de comunicação que tenha instalado, como Whatsapp, Messenger, aplicativo de email e outros.</p>
-        <p><strong>Inclua lembretes de transações</strong><br>
-        Adicione lembretes para que o aplicativo envie um alerta para você se lembrar de sacar dinheiro ou de pagar uma conta que vai vencer. Assim, você mantém a sua vida financeira organizada e em dia!</p>
-        <p>Encontre o Banco24Horas mais perto de você e realize transações de serviços financeiros como saque, extrato e saldo diretamente em um de nossos terminais de autoatendimento. Baixe agora e comece a usar.</p>
-        <p class="tagline">Mais perto de você. Banco24Horas</p>
+        <!-- Prévia (sempre visível) -->
+        <p>O aplicativo do Banco24Horas agora também é a porta de entrada para <strong>novos parceiros</strong>! Cadastre seu comércio e faça parte da maior rede de caixas eletrônicos do Brasil — e claro, você continua contando com todas as funcionalidades para encontrar caixas próximos de você.</p>
+
+        <!-- Conteúdo completo (recolhido por padrão) -->
+        <div class="description-more" id="descriptionMore">
+
+          <p><strong>Cadastro de novos parceiros</strong><br>
+          O Banco24Horas está expandindo sua rede e convida você, comerciante, a fazer parte! Cadastre seu estabelecimento como parceiro e ofereça aos seus clientes a praticidade de um caixa eletrônico próprio. Com o Banco24Horas no seu negócio, você atrai mais clientes, aumenta o movimento e ainda recebe comissão por cada transação realizada.</p>
+
+          <p><strong>Como se cadastrar</strong><br>
+          O processo é rápido e simples: acesse a opção de cadastro no aplicativo, preencha os dados do seu estabelecimento e envie a documentação necessária. Nossa equipe analisa e retorna em poucos dias. Após a aprovação, agendamos a instalação do terminal no seu ponto comercial.</p>
+
+          <p><strong>Benefícios para o seu negócio</strong><br>
+          Além de aumentar o fluxo de pessoas no seu comércio, o parceiro Banco24Horas recebe uma comissão por cada saque realizado no terminal. É uma renda extra que ajuda a equilibrar as contas e ainda fortalece a presença do seu negócio no bairro.</p>
+
+          <p><strong>Suporte completo ao parceiro</strong><br>
+          Você conta com o suporte do Banco24Horas para tirar dúvidas sobre o cadastro, a instalação, a manutenção do terminal e o recebimento das comissões. Tudo pelo próprio aplicativo, de forma prática e segura.</p>
+
+          <p><strong>Confira todas as funcionalidades que o app te oferece:</strong></p>
+          <p><strong>Encontre um Banco24Horas mais próximo</strong><br>
+          Navegue pelo mapa usando a sua localização atual para encontrar os caixas mais próximos de você disponíveis para uso em tempo real. Ou faça uma busca pelo endereço desejado para encontrar os caixas Banco24Horas mais próximos do local.</p>
+          <p><strong>Disponibilidade dos caixas em tempo real</strong><br>
+          Para facilitar com que você encontre um Banco24Horas, o mapa exibirá apenas os caixas disponíveis para uso no exato momento da busca.</p>
+          <p><strong>Filtre a busca para refinar o resultado</strong><br>
+          Utilize os filtros da busca para exibir no mapa apenas os locais onde existem caixas do Banco24Horas que atendem a sua necessidade. Você pode filtrar por tipo de estabelecimento comercial ou por horário de funcionamento.</p>
+          <p><strong>Localize os caixas com acessibilidade</strong><br>
+          Você também pode filtrar a sua busca para ver apenas os caixas Banco24Horas que possuem acessibilidade.</p>
+          <p><strong>Trace rotas até o Banco24Horas</strong><br>
+          Trace uma rota de carro ou a pé até o estabelecimento comercial onde está localizado o Banco24Horas. Você pode ver a rota direto no mapa e acompanhar sua posição enquanto se aproxima do endereço ou pode abri-la em outros aplicativos de navegação que você tenha instalado, como Waze, Google Maps e até mesmo Uber.</p>
+          <p><strong>Saiba quais serviços seu banco oferece</strong><br>
+          Consulte a qualquer momento quais serviços o seu banco oferece para você nos caixas eletrônicos Banco24Horas e crie uma lista dos seus bancos favoritos para facilitar a consulta na próxima vez que precisar.</p>
+          <p><strong>Compartilhe a localização do Banco24Horas</strong><br>
+          Você também pode compartilhar a localização de um dos caixas Banco24Horas com quem desejar por meio de outros aplicativos de comunicação que tenha instalado, como Whatsapp, Messenger, aplicativo de email e outros.</p>
+          <p><strong>Inclua lembretes de transações</strong><br>
+          Adicione lembretes para que o aplicativo envie um alerta para você se lembrar de sacar dinheiro ou de pagar uma conta que vai vencer. Assim, você mantém a sua vida financeira organizada e em dia!</p>
+          <p>Encontre o Banco24Horas mais perto de você e realize transações de serviços financeiros como saque, extrato e saldo diretamente em um de nossos terminais de autoatendimento. Baixe agora e comece a usar.</p>
+          <p class="tagline">Mais perto de você. Banco24Horas</p>
+
+        </div>
+
+        <!-- Botão Ler mais / Ler menos -->
+        <button class="description-toggle" id="descToggle" aria-expanded="false">
+          <span class="toggle-text">Ler mais</span>
+          <span class="material-icons">expand_more</span>
+        </button>
       </div>
     </section>
 
@@ -1100,6 +1153,36 @@
     /* Garante que o botão NÃO esteja desabilitado por engano */
     btn.disabled = false;
     btn.classList.remove('disabled');
+
+    /* ================================================================
+       DESCRIÇÃO RECOLHÍVEL — "Sobre este app"
+       ================================================================ */
+    var descToggle = document.getElementById('descToggle');
+    var descMore   = document.getElementById('descriptionMore');
+    var descArrow  = document.getElementById('descArrow');
+
+    if (descToggle && descMore) {
+      var toggleText = descToggle.querySelector('.toggle-text');
+
+      function setDescOpen(open) {
+        descMore.classList.toggle('open', open);
+        descToggle.classList.toggle('open', open);
+        descToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (toggleText) toggleText.textContent = open ? 'Ler menos' : 'Ler mais';
+      }
+
+      descToggle.addEventListener('click', function () {
+        setDescOpen(!descMore.classList.contains('open'));
+      });
+
+      /* A seta do cabeçalho também expande/recolhe */
+      if (descArrow) {
+        descArrow.addEventListener('click', function () {
+          setDescOpen(!descMore.classList.contains('open'));
+        });
+      }
+    }
+
   })();
   </script>
 
